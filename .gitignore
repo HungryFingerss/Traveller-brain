@@ -1,0 +1,11 @@
+# the project plan stays local
+PLAN.md
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# secrets
+.env
