@@ -26,6 +26,8 @@ that day adds, following these rules exactly.
   Day pages are titled with their date: `# 2025-03-04` -> `[[2025-03-04]]` -> `wiki/days/2025-03-04.md`.
   plans.md is `# Plans` (`[[Plans]]`); raghu.md is `# Raghu` (`[[Raghu]]`).
 - One fact, one home. Write a fact in full on its home page; other pages link to that page instead of repeating it.
+- An event lives on its day page. Other pages only say what is about them and link to the day: in a trip page, 
+  'Started on [[2026-10-01]]', not the whole bus journey
 
   | the fact | its home |
   |---|---|
@@ -175,6 +177,10 @@ Type: self
 
 ## Preferences
 - Likes quiet cafes more than busy ones. (stated by Raghu, 2025-03-04; raw/2025-03-04.md)
+
+## Facts
+- has a job
+- keeps a journal 
 ```
 
 **index.md** (paths are relative to `wiki/`; a page with no other names has no `Also called:`)
