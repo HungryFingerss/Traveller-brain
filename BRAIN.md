@@ -61,6 +61,9 @@ that day adds, following these rules exactly.
   - Opens at 7 am. (stated by Raghu, 2025-03-06; raw/2025-03-06.md)
     - corrected 2025-03-06, before: Opens at 9 am. (stated by Raghu, 2025-03-04; raw/2025-03-04.md)
   ```
+- If the correction moves a fact to another page, correct the old line to say what is now true for this page 
+  (e.g. "Was not at the sunset on YYYY-MM-DD; stayed back with a headache"), keep the before: line under it,
+   and add the fact to its new home page.
 - **Conflict**: when two sources disagree and nothing says which one is right, keep the old line unchanged and add the
   other claim on an indented line under it that starts with `⚠ conflict: `, with its own source. Don't pick a winner:
   ```
