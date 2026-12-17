@@ -9,3 +9,8 @@ venv/
 
 # secrets
 .env
+
+predictions.md
+
+# what the model saw and said on each ingest (local only)
+traces/
