@@ -1,0 +1,13 @@
+# Ravi
+
+Type: person
+Also called: 
+
+## Facts
+- Met on [[2026-10-01]] as the seat neighbour on the overnight bus from [[Majestic]] to [[Hosapete]]. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
+- From Chennai. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
+- Works as a software tester. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
+- On a 2-month break. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
+- Plans much the same route: [[Hampi]] now, [[Gokarna]] later. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
+- Has done this route before. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
+- Snores. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
