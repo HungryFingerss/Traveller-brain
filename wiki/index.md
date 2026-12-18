@@ -1,10 +1,10 @@
 # Index
 
 ## People
-- [[Ravi]] (people/ravi.md): software tester from Chennai, seat neighbour on the bus to Hosapete; gave Gokarna tips; leaving for Gokarna 2026-10-10. Also called: Ravikumar
-- [[Kiran]] (people/kiran.md): owner of Sunflower Cafe, from Hubli; met 2026-10-04. Also called: Kiran bhaiya
-- [[Meera]] (people/meera.md): from Pune, sketching temples; said she is a final-year architecture student, but Divya called her a working architect (conflict); met at Sunflower Cafe 2026-10-05 via Kiran; missed the 2026-10-06 Hemakuta Hill sunset with a headache (corrected 2026-10-09); met again at Annapurna Mess 2026-10-08.
-- [[Divya]] (people/divya.md): Meera's cousin; sunset at Hemakuta Hill 2026-10-06, talking about Pune and college; met with Meera at Annapurna Mess 2026-10-08.
+- [[Ravi]] (people/ravi.md): software tester from Chennai, seat neighbour on the bus to Hosapete; gave Gokarna tips; left for Gokarna 2026-10-10; was wrong about Sunflower Cafe opening days. Also called: Ravikumar
+- [[Kiran]] (people/kiran.md): owner of Sunflower Cafe, from Hubli; met 2026-10-04; Wednesday is his day off (confirmed 2026-10-10). Also called: Kiran bhaiya
+- [[Meera]] (people/meera.md): from Pune, sketching temples; said she is a final-year architecture student, but Divya called her a working architect (conflict); met at Sunflower Cafe 2026-10-05 via Kiran; missed the 2026-10-06 Hemakuta Hill sunset with a headache (corrected 2026-10-09); met again at Annapurna Mess 2026-10-08; Matanga Hill sunrise 2026-10-10.
+- [[Divya]] (people/divya.md): Meera's cousin, called Divi by Meera; sunset at Hemakuta Hill 2026-10-06, talking about Pune and college; met with Meera at Annapurna Mess 2026-10-08; Matanga Hill sunrise 2026-10-10. Also called: Divi
 - [[Hanumappa]] (people/hanumappa.md): boatman; coracle ride on the Tungabhadra 2026-10-09. Also called: the boatman
 
 ## Places
@@ -21,11 +21,12 @@
 - [[Half Moon Beach]] (places/half-moon-beach.md): Gokarna beach, almost empty, best per Ravi.
 - [[Kudle Beach]] (places/kudle-beach.md): Gokarna beach, start of the morning beach walk. Also called: Kudle
 - [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food.
-- [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; visited 2026-10-04 and 2026-10-05; found closed 2026-10-07 (Wednesday; conflict over opening days).
+- [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; closed every Wednesday (Kiran's day off, corrected 2026-10-10); visited 2026-10-04, 2026-10-05 and 2026-10-10; found closed 2026-10-07.
 - [[Virupapur Gaddi]] (places/virupapur-gaddi.md): quiet side across the river from Hampi, by ferry; visited 2026-10-04 and 2026-10-07.
 - [[Annapurna Mess]] (places/annapurna-mess.md): tiny local place in Hampi near the bus stand; plain thali 90 rupees, ragi mudde meal; visited 2026-10-07 and 2026-10-08.
-- [[Matanga Hill]] (places/matanga-hill.md): hill picked for a sunrise on 2026-10-08; missed (overslept). Also called: Matanga hill
+- [[Matanga Hill]] (places/matanga-hill.md): hill for a sunrise; missed 2026-10-08 (overslept); visited 2026-10-10 with Meera and Divya. Also called: Matanga hill
 - [[Tungabhadra]] (places/tungabhadra.md): river at Hampi; coracle ride with Hanumappa 2026-10-09.
+- [[Badami Caves]] (places/badami-caves.md): possible stop on the way to Gokarna, considered 2026-10-10. Also called: Badami caves
 
 ## Days
 - [[2026-10-01]] (days/2026-10-01.md): overnight bus from Majestic to Hosapete; met Ravi.
@@ -37,9 +38,10 @@
 - [[2026-10-07]] (days/2026-10-07.md): Sunflower Cafe found closed; thali at Annapurna Mess; planned Matanga Hill sunrise for 2026-10-08.
 - [[2026-10-08]] (days/2026-10-08.md): overslept, missed Matanga Hill sunrise; ragi mudde at Annapurna Mess; met Meera's cousin Divya.
 - [[2026-10-09]] (days/2026-10-09.md): coracle ride on the Tungabhadra with Hanumappa; booked train to Gokarna Road for 2026-10-12; corrected the 2026-10-06 sunset.
+- [[2026-10-10]] (days/2026-10-10.md): Matanga Hill sunrise with Meera and Divya; Ravi left for Gokarna; farewell lunch at Sunflower Cafe, Kiran confirmed Wednesday closing; thinking of Badami Caves.
 
 ## Trips
-- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train booked for 2026-10-12).
+- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train booked for 2026-10-12; Badami Caves stop considered).
 
 ## Other
 - [[Plans]] (plans.md): every plan and its status.

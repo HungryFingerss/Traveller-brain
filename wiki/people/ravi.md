@@ -16,3 +16,5 @@ Also called: Ravikumar
 - Full name is Ravikumar, "but nobody calls me that". (said by [[Ravi]], 2026-10-03; raw/2026-10-03.md)
 - Went to [[Vittala Temple]] with Raghu on the morning of [[2026-10-06]]. (stated by Raghu, 2026-10-06; raw/2026-10-06.md)
 - Is leaving for [[Gokarna]] on 2026-10-10. (said by [[Ravi]], 2026-10-06; raw/2026-10-06.md)
+- Left for [[Gokarna]] on [[2026-10-10]]. (stated by Raghu, 2026-10-10; raw/2026-10-10.md)
+- Was wrong that [[Sunflower Cafe]] is open every day: it closes on Wednesdays (see [[Sunflower Cafe]]). (stated by Raghu, 2026-10-10; raw/2026-10-10.md)
