@@ -29,6 +29,8 @@ Type: plans
 
 ## Train to Gokarna Road
 - planned 2026-10-09: ticket booked for the train from [[Hosapete]] to [[Gokarna Road]] on 2026-10-12 at 6:40 am. (stated by Raghu, 2026-10-09; raw/2026-10-09.md)
+- missed 2026-10-12: the auto booked for 5:45 never came; reached the station in [[Hosapete]] at 6:55, after the train had gone; ticket wasted. Took the overnight sleeper bus from [[Hosapete]] at 8 pm instead (see [[2026-10-12]]). (stated by Raghu, 2026-10-12; raw/2026-10-12.md)
 
 ## Stop at Badami Caves
 - planned 2026-10-10: thinking of stopping at [[Badami Caves]] on the way to [[Gokarna]]; needs to check that it works with the train. (stated by Raghu, 2026-10-10; raw/2026-10-10.md)
+- dropped 2026-10-12: no time after missing the train. (stated by Raghu, 2026-10-12; raw/2026-10-12.md)

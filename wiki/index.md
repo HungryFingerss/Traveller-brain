@@ -9,7 +9,7 @@
 
 ## Places
 - [[Majestic]] (places/majestic.md): where the overnight bus to Hosapete left from.
-- [[Hosapete]] (places/hosapete.md): bus destination, the way in to Hampi; reached 2026-10-02; train to Gokarna Road booked from here for 2026-10-12.
+- [[Hosapete]] (places/hosapete.md): bus destination, the way in to Hampi; reached 2026-10-02; missed the 2026-10-12 train to Gokarna Road from its station, left by overnight sleeper bus that evening.
 - [[Hampi]] (places/hampi.md): first stop of the October 2026 Trip; visited 2026-10-02.
 - [[Gokarna]] (places/gokarna.md): planned stop after Hampi; beaches and beach walk per Ravi.
 - [[Gokarna Road]] (places/gokarna-road.md): railway stop for Gokarna; train from Hosapete booked for 2026-10-12.
@@ -26,7 +26,7 @@
 - [[Annapurna Mess]] (places/annapurna-mess.md): tiny local place in Hampi near the bus stand; plain thali 90 rupees, ragi mudde meal; visited 2026-10-07 and 2026-10-08.
 - [[Matanga Hill]] (places/matanga-hill.md): hill for a sunrise; missed 2026-10-08 (overslept); visited 2026-10-10 with Meera and Divya. Also called: Matanga hill
 - [[Tungabhadra]] (places/tungabhadra.md): river at Hampi; coracle ride with Hanumappa 2026-10-09.
-- [[Badami Caves]] (places/badami-caves.md): possible stop on the way to Gokarna, considered 2026-10-10. Also called: Badami caves
+- [[Badami Caves]] (places/badami-caves.md): possible stop on the way to Gokarna, considered 2026-10-10, dropped 2026-10-12 for lack of time. Also called: Badami caves
 
 ## Days
 - [[2026-10-01]] (days/2026-10-01.md): overnight bus from Majestic to Hosapete; met Ravi.
@@ -39,9 +39,10 @@
 - [[2026-10-08]] (days/2026-10-08.md): overslept, missed Matanga Hill sunrise; ragi mudde at Annapurna Mess; met Meera's cousin Divya.
 - [[2026-10-09]] (days/2026-10-09.md): coracle ride on the Tungabhadra with Hanumappa; booked train to Gokarna Road for 2026-10-12; corrected the 2026-10-06 sunset.
 - [[2026-10-10]] (days/2026-10-10.md): Matanga Hill sunrise with Meera and Divya; Ravi left for Gokarna; farewell lunch at Sunflower Cafe, Kiran confirmed Wednesday closing; thinking of Badami Caves.
+- [[2026-10-12]] (days/2026-10-12.md): auto never came, missed the train to Gokarna Road; Badami Caves dropped; overnight sleeper bus from Hosapete at 8 pm.
 
 ## Trips
-- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train booked for 2026-10-12; Badami Caves stop considered).
+- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped).
 
 ## Other
 - [[Plans]] (plans.md): every plan and its status.
