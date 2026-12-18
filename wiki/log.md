@@ -13,3 +13,4 @@
 - 2026-10-13 | raw/2026-10-13.md | new: days/2026-10-13.md, people/sameer.md, places/blue-lagoon-shack.md | updated: places/gokarna.md, places/kudle-beach.md, plans.md, trips/october-2026-trip.md, index.md, log.md
 - 2026-10-14 | raw/2026-10-14.md | new: days/2026-10-14.md, people/anna.md | updated: places/om-beach.md, places/kudle-beach.md, plans.md, raghu.md, trips/october-2026-trip.md, index.md, log.md
 - 2026-10-15 | raw/2026-10-15.md | new: days/2026-10-15.md | updated: people/ravi.md, places/half-moon-beach.md, places/blue-lagoon-shack.md, plans.md, trips/october-2026-trip.md, index.md, log.md
+- 2026-10-16 | raw/2026-10-16.md | new: days/2026-10-16.md | updated: places/half-moon-beach.md, plans.md, trips/october-2026-trip.md, index.md, log.md
