@@ -10,3 +10,4 @@
 - 2026-10-09 | raw/2026-10-09.md | new: days/2026-10-09.md, people/hanumappa.md, places/tungabhadra.md, places/gokarna-road.md | updated: days/2026-10-06.md, people/meera.md, people/divya.md, places/hosapete.md, places/hemakuta-hill.md, plans.md, trips/october-2026-trip.md, index.md, log.md
 - 2026-10-10 | raw/2026-10-10.md | new: days/2026-10-10.md, places/badami-caves.md | updated: people/ravi.md, people/kiran.md, people/meera.md, people/divya.md, places/matanga-hill.md, places/sunflower-cafe.md, plans.md, trips/october-2026-trip.md, index.md, log.md
 - 2026-10-12 | raw/2026-10-12.md | new: days/2026-10-12.md | updated: places/hosapete.md, places/badami-caves.md, plans.md, trips/october-2026-trip.md, index.md, log.md
+- 2026-10-13 | raw/2026-10-13.md | new: days/2026-10-13.md, people/sameer.md, places/blue-lagoon-shack.md | updated: places/gokarna.md, places/kudle-beach.md, plans.md, trips/october-2026-trip.md, index.md, log.md

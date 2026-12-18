@@ -8,6 +8,7 @@ Type: plans
 
 ## Visit Gokarna
 - planned 2026-10-01: go to [[Gokarna]] after [[Hampi]]; after that, undecided. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
+- done 2026-10-13: reached [[Gokarna]] around 7 in the morning and checked into [[Blue Lagoon Shack]] on [[Kudle Beach]]. (stated by Raghu, 2026-10-13; raw/2026-10-13.md)
 
 ## Ask Ravi about the route
 - planned 2026-10-01: ask [[Ravi]] about the route on 2026-10-02, since he has done it before. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
