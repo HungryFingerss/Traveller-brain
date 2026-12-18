@@ -9,3 +9,4 @@ Type: place
 
 ## Visits
 - 2026-10-04: visited; crossed by ferry and found [[Sunflower Cafe]]. (stated by Raghu, 2026-10-04; raw/2026-10-04.md)
+- 2026-10-07: visited; crossed the river for [[Sunflower Cafe]] and found it closed. (inferred: "Crossed the river for Sunflower Cafe", which is in Virupapur Gaddi, 2026-10-07; raw/2026-10-04.md, raw/2026-10-07.md)

@@ -20,3 +20,6 @@ Type: plans
 ## Sunset at Hemakuta Hill with Meera
 - planned 2026-10-05: sunset at [[Hemakuta Hill]] on the evening of 2026-10-06 with [[Meera]]; maybe her cousin will come along. (stated by Raghu, 2026-10-05; raw/2026-10-05.md)
 - done 2026-10-06: watched the sunset at [[Hemakuta Hill]] with [[Meera]] on [[2026-10-06]]. (stated by Raghu, 2026-10-06; raw/2026-10-06.md)
+
+## Sunrise at Matanga Hill
+- planned 2026-10-07: sunrise at [[Matanga Hill]] on 2026-10-08, with an alarm set for 4:45. (stated by Raghu, 2026-10-07; raw/2026-10-07.md)

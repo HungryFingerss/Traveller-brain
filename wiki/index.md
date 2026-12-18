@@ -18,8 +18,10 @@
 - [[Half Moon Beach]] (places/half-moon-beach.md): Gokarna beach, almost empty, best per Ravi.
 - [[Kudle Beach]] (places/kudle-beach.md): Gokarna beach, start of the morning beach walk. Also called: Kudle
 - [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food.
-- [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; visited 2026-10-04 and 2026-10-05.
-- [[Virupapur Gaddi]] (places/virupapur-gaddi.md): quiet side across the river from Hampi, by ferry; visited 2026-10-04.
+- [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; visited 2026-10-04 and 2026-10-05; found closed 2026-10-07 (Wednesday; conflict over opening days).
+- [[Virupapur Gaddi]] (places/virupapur-gaddi.md): quiet side across the river from Hampi, by ferry; visited 2026-10-04 and 2026-10-07.
+- [[Annapurna Mess]] (places/annapurna-mess.md): tiny local place near the bus stand, plain thali 90 rupees; visited 2026-10-07.
+- [[Matanga Hill]] (places/matanga-hill.md): hill picked for a sunrise on 2026-10-08. Also called: Matanga hill
 
 ## Days
 - [[2026-10-01]] (days/2026-10-01.md): overnight bus from Majestic to Hosapete; met Ravi.
@@ -28,6 +30,7 @@
 - [[2026-10-04]] (days/2026-10-04.md): ferry to Virupapur Gaddi; found Sunflower Cafe; met Kiran.
 - [[2026-10-05]] (days/2026-10-05.md): back at Sunflower Cafe; met Meera via Kiran; planned Hemakuta Hill sunset for 2026-10-06.
 - [[2026-10-06]] (days/2026-10-06.md): Vittala Temple with Ravi; Ravi leaving for Gokarna 2026-10-10; sunset at Hemakuta Hill with Meera.
+- [[2026-10-07]] (days/2026-10-07.md): Sunflower Cafe found closed; thali at Annapurna Mess; planned Matanga Hill sunrise for 2026-10-08.
 
 ## Trips
 - [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna.
