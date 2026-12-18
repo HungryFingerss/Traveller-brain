@@ -38,3 +38,6 @@ Type: plans
 
 ## Paradise Beach trek with Anna
 - planned 2026-10-14: do the [[Paradise Beach]] trek with [[Anna]] on 2026-10-16 (Friday). (stated by Raghu, 2026-10-14; raw/2026-10-14.md)
+
+## Half Moon Beach with Ravi
+- planned 2026-10-15: maybe go to [[Half Moon Beach]] with [[Ravi]] on 2026-10-16, after the [[Paradise Beach]] trek; suggested by [[Ravi]], who says it is dead quiet. (stated by Raghu, 2026-10-15; raw/2026-10-15.md)
