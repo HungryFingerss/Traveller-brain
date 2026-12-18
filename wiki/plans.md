@@ -12,3 +12,6 @@ Type: plans
 ## Ask Ravi about the route
 - planned 2026-10-01: ask [[Ravi]] about the route on 2026-10-02, since he has done it before. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
 - done 2026-10-02: asked [[Ravi]] about [[Gokarna]] over chai in the evening and noted his tips. (stated by Raghu, 2026-10-02; raw/2026-10-02.md)
+
+## Find Sunflower Cafe
+- planned 2026-10-03: cross the river on 2026-10-04 and find [[Sunflower Cafe]], recommended by [[Ravi]]. (stated by Raghu, 2026-10-03; raw/2026-10-03.md)
