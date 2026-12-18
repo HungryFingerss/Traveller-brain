@@ -1,7 +1,7 @@
 # October 2026 Trip
 
 Type: trip
-Days: [[2026-10-01]], [[2026-10-02]], [[2026-10-03]], [[2026-10-04]], [[2026-10-05]], [[2026-10-06]], [[2026-10-07]], [[2026-10-08]], [[2026-10-09]], [[2026-10-10]], [[2026-10-12]]
+Days: [[2026-10-01]], [[2026-10-02]], [[2026-10-03]], [[2026-10-04]], [[2026-10-05]], [[2026-10-06]], [[2026-10-07]], [[2026-10-08]], [[2026-10-09]], [[2026-10-10]], [[2026-10-12]], [[2026-10-13]]
 
 ## Facts
 - Three weeks off, with no laptop and no standups. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
@@ -11,3 +11,4 @@ Days: [[2026-10-01]], [[2026-10-02]], [[2026-10-03]], [[2026-10-04]], [[2026-10-
 - Booked the train out of the Hampi area to [[Gokarna Road]] on [[2026-10-09]] (see [[Plans]]). (stated by Raghu, 2026-10-09; raw/2026-10-09.md)
 - A stop at [[Badami Caves]] on the way to [[Gokarna]] was considered on [[2026-10-10]] (see [[Plans]]). (stated by Raghu, 2026-10-10; raw/2026-10-10.md)
 - Missed the train on [[2026-10-12]] and left [[Hosapete]] on the overnight sleeper bus instead; the [[Badami Caves]] stop was dropped (see [[Plans]]). (stated by Raghu, 2026-10-12; raw/2026-10-12.md)
+- Reached [[Gokarna]] on [[2026-10-13]], staying at [[Blue Lagoon Shack]] on [[Kudle Beach]]. (stated by Raghu, 2026-10-13; raw/2026-10-13.md)

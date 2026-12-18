@@ -6,12 +6,13 @@
 - [[Meera]] (people/meera.md): from Pune, sketching temples; said she is a final-year architecture student, but Divya called her a working architect (conflict); met at Sunflower Cafe 2026-10-05 via Kiran; missed the 2026-10-06 Hemakuta Hill sunset with a headache (corrected 2026-10-09); met again at Annapurna Mess 2026-10-08; Matanga Hill sunrise 2026-10-10.
 - [[Divya]] (people/divya.md): Meera's cousin, called Divi by Meera; sunset at Hemakuta Hill 2026-10-06, talking about Pune and college; met with Meera at Annapurna Mess 2026-10-08; Matanga Hill sunrise 2026-10-10. Also called: Divi
 - [[Hanumappa]] (people/hanumappa.md): boatman; coracle ride on the Tungabhadra 2026-10-09. Also called: the boatman
+- [[Sameer]] (people/sameer.md): runs Blue Lagoon Shack on Kudle Beach; made coffee on arrival 2026-10-13.
 
 ## Places
 - [[Majestic]] (places/majestic.md): where the overnight bus to Hosapete left from.
 - [[Hosapete]] (places/hosapete.md): bus destination, the way in to Hampi; reached 2026-10-02; missed the 2026-10-12 train to Gokarna Road from its station, left by overnight sleeper bus that evening.
 - [[Hampi]] (places/hampi.md): first stop of the October 2026 Trip; visited 2026-10-02.
-- [[Gokarna]] (places/gokarna.md): planned stop after Hampi; beaches and beach walk per Ravi.
+- [[Gokarna]] (places/gokarna.md): stop after Hampi; beaches and beach walk per Ravi; reached 2026-10-13.
 - [[Gokarna Road]] (places/gokarna-road.md): railway stop for Gokarna; train from Hosapete booked for 2026-10-12.
 - [[Mango Leaf Guesthouse]] (places/mango-leaf-guesthouse.md): guesthouse near the bazaar in Hampi, 600 a night.
 - [[Virupaksha Temple]] (places/virupaksha-temple.md): huge temple in Hampi with an elephant.
@@ -19,7 +20,8 @@
 - [[Hemakuta Hill]] (places/hemakuta-hill.md): hill in Hampi; sunsets on 2026-10-03 (alone) and 2026-10-06 (with Divya, corrected from Meera). Also called: Hemakuta hill, Hemakuta
 - [[Om Beach]] (places/om-beach.md): Gokarna beach, crowded and overrated per Ravi.
 - [[Half Moon Beach]] (places/half-moon-beach.md): Gokarna beach, almost empty, best per Ravi.
-- [[Kudle Beach]] (places/kudle-beach.md): Gokarna beach, start of the morning beach walk. Also called: Kudle
+- [[Kudle Beach]] (places/kudle-beach.md): calm Gokarna beach, start of the morning beach walk; Blue Lagoon Shack is here; visited 2026-10-13. Also called: Kudle, Kudle beach
+- [[Blue Lagoon Shack]] (places/blue-lagoon-shack.md): hut on Kudle Beach, 20 steps from the water, run by Sameer; stayed from 2026-10-13.
 - [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food.
 - [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; closed every Wednesday (Kiran's day off, corrected 2026-10-10); visited 2026-10-04, 2026-10-05 and 2026-10-10; found closed 2026-10-07.
 - [[Virupapur Gaddi]] (places/virupapur-gaddi.md): quiet side across the river from Hampi, by ferry; visited 2026-10-04 and 2026-10-07.
@@ -40,9 +42,10 @@
 - [[2026-10-09]] (days/2026-10-09.md): coracle ride on the Tungabhadra with Hanumappa; booked train to Gokarna Road for 2026-10-12; corrected the 2026-10-06 sunset.
 - [[2026-10-10]] (days/2026-10-10.md): Matanga Hill sunrise with Meera and Divya; Ravi left for Gokarna; farewell lunch at Sunflower Cafe, Kiran confirmed Wednesday closing; thinking of Badami Caves.
 - [[2026-10-12]] (days/2026-10-12.md): auto never came, missed the train to Gokarna Road; Badami Caves dropped; overnight sleeper bus from Hosapete at 8 pm.
+- [[2026-10-13]] (days/2026-10-13.md): reached Gokarna around 7 am; Blue Lagoon Shack on Kudle Beach, coffee from Sameer; slept most of the afternoon.
 
 ## Trips
-- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped).
+- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped; reached Gokarna 2026-10-13, staying at Blue Lagoon Shack on Kudle Beach).
 
 ## Other
 - [[Plans]] (plans.md): every plan and its status.
