@@ -1,13 +1,13 @@
 # Index
 
 ## People
-- [[Ravi]] (people/ravi.md): software tester from Chennai, seat neighbour on the bus to Hosapete; gave Gokarna tips; left for Gokarna 2026-10-10; was wrong about Sunflower Cafe opening days; turned up at Blue Lagoon Shack 2026-10-15, staying two huts down. Also called: Ravikumar, R
+- [[Ravi]] (people/ravi.md): software tester from Chennai, seat neighbour on the bus to Hosapete; gave Gokarna tips; left for Gokarna 2026-10-10; was wrong about Sunflower Cafe opening days; turned up at Blue Lagoon Shack 2026-10-15, staying two huts down; sunset on Kudle Beach 2026-10-20. Also called: Ravikumar, R
 - [[Kiran]] (people/kiran.md): owner of Sunflower Cafe, from Hubli; met 2026-10-04; Wednesday is his day off (confirmed 2026-10-10). Also called: Kiran bhaiya
 - [[Meera]] (people/meera.md): from Pune, sketching temples; said she is a final-year architecture student, but Divya called her a working architect (conflict); met at Sunflower Cafe 2026-10-05 via Kiran; missed the 2026-10-06 Hemakuta Hill sunset with a headache (corrected 2026-10-09); met again at Annapurna Mess 2026-10-08; Matanga Hill sunrise 2026-10-10.
 - [[Divya]] (people/divya.md): Meera's cousin, called Divi by Meera; sunset at Hemakuta Hill 2026-10-06, talking about Pune and college; met with Meera at Annapurna Mess 2026-10-08; Matanga Hill sunrise 2026-10-10. Also called: Divi
 - [[Hanumappa]] (people/hanumappa.md): boatman; coracle ride on the Tungabhadra 2026-10-09. Also called: the boatman
-- [[Sameer]] (people/sameer.md): runs Blue Lagoon Shack on Kudle Beach; made coffee on arrival 2026-10-13.
-- [[Anna]] (people/anna.md): from Hamburg, travelling India for four months; met at a cafe on Om Beach 2026-10-14; Paradise Beach trek planned for 2026-10-16, rained off, done together 2026-10-18.
+- [[Sameer]] (people/sameer.md): runs Blue Lagoon Shack on Kudle Beach; made coffee on arrival 2026-10-13; cooked fish in a banana leaf at the Kudle Beach sunset 2026-10-20; said the Hampi auto should have been 100 max.
+- [[Anna]] (people/anna.md): from Hamburg, travelling India for four months; met at a cafe on Om Beach 2026-10-14; Paradise Beach trek planned for 2026-10-16, rained off, done together 2026-10-18; sunset on Kudle Beach 2026-10-20.
 
 ## Places
 - [[Majestic]] (places/majestic.md): where the overnight bus to Hosapete left from.
@@ -21,7 +21,7 @@
 - [[Hemakuta Hill]] (places/hemakuta-hill.md): hill in Hampi; sunsets on 2026-10-03 (alone) and 2026-10-06 (with Divya, corrected from Meera). Also called: Hemakuta hill, Hemakuta
 - [[Om Beach]] (places/om-beach.md): Gokarna beach, crowded and overrated per Ravi, but neither on 2026-10-14 (conflict); two curves like the Om symbol; visited 2026-10-14, met Anna; passed through on the trek 2026-10-18. Also called: Om beach
 - [[Half Moon Beach]] (places/half-moon-beach.md): Gokarna beach, almost empty, best, dead quiet per Ravi, but packed with a college group on 2026-10-16 (conflict); visited 2026-10-16, left after 20 minutes; passed through on the trek 2026-10-18.
-- [[Kudle Beach]] (places/kudle-beach.md): calm Gokarna beach, start of the morning beach walk; Blue Lagoon Shack is here; headland walk to Om Beach; visited 2026-10-13, 2026-10-14 and 2026-10-18 (start of the trek with Anna). Also called: Kudle, Kudle beach
+- [[Kudle Beach]] (places/kudle-beach.md): calm Gokarna beach, start of the morning beach walk; Blue Lagoon Shack is here; headland walk to Om Beach; visited 2026-10-13, 2026-10-14, 2026-10-18 (start of the trek with Anna) and 2026-10-20 (sunset with Sameer, Anna and Ravi). Also called: Kudle, Kudle beach
 - [[Blue Lagoon Shack]] (places/blue-lagoon-shack.md): hut on Kudle Beach, 20 steps from the water, run by Sameer; stayed from 2026-10-13; Ravi walked in 2026-10-15.
 - [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food or water to buy (confirmed 2026-10-18); visited 2026-10-18 at the end of the trek with Anna.
 - [[Mahabaleshwar Temple]] (places/mahabaleshwar-temple.md): temple in the town of Gokarna; visited the morning of 2026-10-19. Also called: the Mahabaleshwar temple
@@ -31,6 +31,7 @@
 - [[Matanga Hill]] (places/matanga-hill.md): hill for a sunrise; missed 2026-10-08 (overslept); visited 2026-10-10 with Meera and Divya. Also called: Matanga hill
 - [[Tungabhadra]] (places/tungabhadra.md): river at Hampi; coracle ride with Hanumappa 2026-10-09.
 - [[Badami Caves]] (places/badami-caves.md): possible stop on the way to Gokarna, considered 2026-10-10, dropped 2026-10-12 for lack of time. Also called: Badami caves
+- [[Udupi]] (places/udupi.md): possible next stop after Gokarna, considered 2026-10-20.
 
 ## Days
 - [[2026-10-01]] (days/2026-10-01.md): overnight bus from Majestic to Hosapete; met Ravi.
@@ -50,9 +51,10 @@
 - [[2026-10-16]] (days/2026-10-16.md): heavy rain, Paradise Beach trek cancelled; Half Moon Beach in the afternoon, packed with a college group, left after 20 minutes.
 - [[2026-10-18]] (days/2026-10-18.md): full trek Kudle -> Om -> Half Moon -> Paradise with Anna, about 3 hours, done before lunch; nothing to buy at Paradise Beach, carried 2 litres of water each.
 - [[2026-10-19]] (days/2026-10-19.md): lazy day; Mahabaleshwar Temple in the morning; looked back on likes and dislikes of the three weeks.
+- [[2026-10-20]] (days/2026-10-20.md): sunset on Kudle Beach with Sameer, Anna and Ravi; Sameer's fish in a banana leaf; learned the Hampi auto was overpriced; maybe Udupi next.
 
 ## Trips
-- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped; reached Gokarna 2026-10-13, staying at Blue Lagoon Shack on Kudle Beach; Ravi there from 2026-10-15; Paradise Beach trek rained off 2026-10-16, done with Anna 2026-10-18; looked back on the trip 2026-10-19).
+- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped; reached Gokarna 2026-10-13, staying at Blue Lagoon Shack on Kudle Beach; Ravi there from 2026-10-15; Paradise Beach trek rained off 2026-10-16, done with Anna 2026-10-18; looked back on the trip 2026-10-19; maybe Udupi next, 2026-10-20).
 
 ## Other
 - [[Plans]] (plans.md): every plan and its status.

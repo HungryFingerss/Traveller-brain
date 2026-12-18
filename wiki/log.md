@@ -16,3 +16,4 @@
 - 2026-10-16 | raw/2026-10-16.md | new: days/2026-10-16.md | updated: places/half-moon-beach.md, plans.md, trips/october-2026-trip.md, index.md, log.md
 - 2026-10-18 | raw/2026-10-18.md | new: days/2026-10-18.md | updated: people/anna.md, places/kudle-beach.md, places/om-beach.md, places/half-moon-beach.md, places/paradise-beach.md, places/gokarna.md, plans.md, trips/october-2026-trip.md, index.md, log.md
 - 2026-10-19 | raw/2026-10-19.md | new: days/2026-10-19.md, places/mahabaleshwar-temple.md | updated: raghu.md, trips/october-2026-trip.md, index.md, log.md
+- 2026-10-20 | raw/2026-10-20.md | new: days/2026-10-20.md, places/udupi.md | updated: people/sameer.md, people/anna.md, people/ravi.md, places/kudle-beach.md, plans.md, raghu.md, trips/october-2026-trip.md, index.md, log.md
