@@ -14,3 +14,5 @@ Also called: Ravikumar
 - Had chai with Raghu on the evening of [[2026-10-02]] and gave tips on [[Gokarna]] and its beaches, and recommended [[Sunflower Cafe]]. (stated by Raghu, 2026-10-02; raw/2026-10-02.md)
 - Messaged on [[2026-10-03]]. (stated by Raghu, 2026-10-03; raw/2026-10-03.md)
 - Full name is Ravikumar, "but nobody calls me that". (said by [[Ravi]], 2026-10-03; raw/2026-10-03.md)
+- Went to [[Vittala Temple]] with Raghu on the morning of [[2026-10-06]]. (stated by Raghu, 2026-10-06; raw/2026-10-06.md)
+- Is leaving for [[Gokarna]] on 2026-10-10. (said by [[Ravi]], 2026-10-06; raw/2026-10-06.md)
