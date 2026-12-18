@@ -3,7 +3,8 @@
 ## People
 - [[Ravi]] (people/ravi.md): software tester from Chennai, seat neighbour on the bus to Hosapete; gave Gokarna tips; leaving for Gokarna 2026-10-10. Also called: Ravikumar
 - [[Kiran]] (people/kiran.md): owner of Sunflower Cafe, from Hubli; met 2026-10-04. Also called: Kiran bhaiya
-- [[Meera]] (people/meera.md): architecture student from Pune sketching temples; met at Sunflower Cafe 2026-10-05 via Kiran; sunset at Hemakuta Hill 2026-10-06.
+- [[Meera]] (people/meera.md): from Pune, sketching temples; said she is a final-year architecture student, but Divya called her a working architect (conflict); met at Sunflower Cafe 2026-10-05 via Kiran; sunset at Hemakuta Hill 2026-10-06; met again at Annapurna Mess 2026-10-08.
+- [[Divya]] (people/divya.md): Meera's cousin; met at Annapurna Mess 2026-10-08.
 
 ## Places
 - [[Majestic]] (places/majestic.md): where the overnight bus to Hosapete left from.
@@ -20,8 +21,8 @@
 - [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food.
 - [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; visited 2026-10-04 and 2026-10-05; found closed 2026-10-07 (Wednesday; conflict over opening days).
 - [[Virupapur Gaddi]] (places/virupapur-gaddi.md): quiet side across the river from Hampi, by ferry; visited 2026-10-04 and 2026-10-07.
-- [[Annapurna Mess]] (places/annapurna-mess.md): tiny local place near the bus stand, plain thali 90 rupees; visited 2026-10-07.
-- [[Matanga Hill]] (places/matanga-hill.md): hill picked for a sunrise on 2026-10-08. Also called: Matanga hill
+- [[Annapurna Mess]] (places/annapurna-mess.md): tiny local place in Hampi near the bus stand; plain thali 90 rupees, ragi mudde meal; visited 2026-10-07 and 2026-10-08.
+- [[Matanga Hill]] (places/matanga-hill.md): hill picked for a sunrise on 2026-10-08; missed (overslept). Also called: Matanga hill
 
 ## Days
 - [[2026-10-01]] (days/2026-10-01.md): overnight bus from Majestic to Hosapete; met Ravi.
@@ -31,6 +32,7 @@
 - [[2026-10-05]] (days/2026-10-05.md): back at Sunflower Cafe; met Meera via Kiran; planned Hemakuta Hill sunset for 2026-10-06.
 - [[2026-10-06]] (days/2026-10-06.md): Vittala Temple with Ravi; Ravi leaving for Gokarna 2026-10-10; sunset at Hemakuta Hill with Meera.
 - [[2026-10-07]] (days/2026-10-07.md): Sunflower Cafe found closed; thali at Annapurna Mess; planned Matanga Hill sunrise for 2026-10-08.
+- [[2026-10-08]] (days/2026-10-08.md): overslept, missed Matanga Hill sunrise; ragi mudde at Annapurna Mess; met Meera's cousin Divya.
 
 ## Trips
 - [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna.
