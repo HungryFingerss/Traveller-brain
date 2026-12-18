@@ -4,9 +4,11 @@ Type: plans
 
 ## Visit Hampi
 - planned 2026-10-01: go to [[Hampi]] first on the [[October 2026 Trip]], via the overnight bus to [[Hosapete]]. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
+- done 2026-10-02: reached [[Hampi]] by auto from [[Hosapete]] and checked into [[Mango Leaf Guesthouse]]. (stated by Raghu, 2026-10-02; raw/2026-10-02.md)
 
 ## Visit Gokarna
 - planned 2026-10-01: go to [[Gokarna]] after [[Hampi]]; after that, undecided. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
 
 ## Ask Ravi about the route
 - planned 2026-10-01: ask [[Ravi]] about the route on 2026-10-02, since he has done it before. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
+- done 2026-10-02: asked [[Ravi]] about [[Gokarna]] over chai in the evening and noted his tips. (stated by Raghu, 2026-10-02; raw/2026-10-02.md)
