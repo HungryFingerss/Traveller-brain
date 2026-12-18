@@ -20,7 +20,7 @@
 - [[Vittala Temple]] (places/vittala-temple.md): temple in Hampi with the stone chariot; visited 2026-10-06 with Ravi. Also called: Vittala temple
 - [[Hemakuta Hill]] (places/hemakuta-hill.md): hill in Hampi; sunsets on 2026-10-03 (alone) and 2026-10-06 (with Divya, corrected from Meera). Also called: Hemakuta hill, Hemakuta
 - [[Om Beach]] (places/om-beach.md): Gokarna beach, crowded and overrated per Ravi, but neither on 2026-10-14 (conflict); two curves like the Om symbol; visited 2026-10-14, met Anna. Also called: Om beach
-- [[Half Moon Beach]] (places/half-moon-beach.md): Gokarna beach, almost empty, best, dead quiet per Ravi; possible visit with Ravi planned for 2026-10-16.
+- [[Half Moon Beach]] (places/half-moon-beach.md): Gokarna beach, almost empty, best, dead quiet per Ravi, but packed with a college group on 2026-10-16 (conflict); visited 2026-10-16, left after 20 minutes.
 - [[Kudle Beach]] (places/kudle-beach.md): calm Gokarna beach, start of the morning beach walk; Blue Lagoon Shack is here; headland walk to Om Beach; visited 2026-10-13 and 2026-10-14. Also called: Kudle, Kudle beach
 - [[Blue Lagoon Shack]] (places/blue-lagoon-shack.md): hut on Kudle Beach, 20 steps from the water, run by Sameer; stayed from 2026-10-13; Ravi walked in 2026-10-15.
 - [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food.
@@ -46,9 +46,10 @@
 - [[2026-10-13]] (days/2026-10-13.md): reached Gokarna around 7 am; Blue Lagoon Shack on Kudle Beach, coffee from Sameer; slept most of the afternoon.
 - [[2026-10-14]] (days/2026-10-14.md): walked over the headland from Kudle Beach to Om Beach, loved it; met Anna; planned Paradise Beach trek for 2026-10-16.
 - [[2026-10-15]] (days/2026-10-15.md): Ravi turned up at Blue Lagoon Shack, staying two huts down; maybe Half Moon Beach with him on 2026-10-16.
+- [[2026-10-16]] (days/2026-10-16.md): heavy rain, Paradise Beach trek cancelled; Half Moon Beach in the afternoon, packed with a college group, left after 20 minutes.
 
 ## Trips
-- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped; reached Gokarna 2026-10-13, staying at Blue Lagoon Shack on Kudle Beach; Ravi there from 2026-10-15).
+- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped; reached Gokarna 2026-10-13, staying at Blue Lagoon Shack on Kudle Beach; Ravi there from 2026-10-15; Paradise Beach trek rained off 2026-10-16).
 
 ## Other
 - [[Plans]] (plans.md): every plan and its status.
