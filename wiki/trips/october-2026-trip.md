@@ -1,7 +1,7 @@
 # October 2026 Trip
 
 Type: trip
-Days: [[2026-10-01]], [[2026-10-02]], [[2026-10-03]]
+Days: [[2026-10-01]], [[2026-10-02]], [[2026-10-03]], [[2026-10-04]]
 
 ## Facts
 - Three weeks off, with no laptop and no standups. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)

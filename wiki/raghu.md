@@ -4,6 +4,7 @@ Type: self
 
 ## Preferences
 - Values time alone and away from the phone: sitting alone on [[Hemakuta Hill]] at sunset without looking at the phone was "exactly why I came". (stated by Raghu, 2026-10-03; raw/2026-10-03.md)
+- Prefers quiet places to busy, pushy ones: praised [[Virupapur Gaddi]] as "way quieter than the bazaar side", with "nobody shouting at you to buy things". (inferred: "Way quieter than the bazaar side", "nobody shouting at you to buy things", 2026-10-04; raw/2026-10-04.md)
 
 ## Facts
 - Took three weeks off starting 2026-10-01, with no laptop and no standups. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)
