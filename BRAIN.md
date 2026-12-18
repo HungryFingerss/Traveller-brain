@@ -94,7 +94,8 @@ that day adds, following these rules exactly.
   went there, marked `visited` or `found closed`. No line means not visited. Plans live in plans.md.
 - Never write facts that are only true "so far" ("not visited yet", "only planned so far", "not reached yet"): they
   go stale the next day. Write what happened, with its date. If an existing line is like that and a newer entry
-  makes it untrue, correct it the same way as a wrong fact (see Changes).
+  makes it untrue, correct it the same way as a wrong fact (see Changes). A ⚠ line saying something isn't known
+  (which town a place is in, who someone is) is a "so far" fact too: when a newer entry answers it, correct it.
 - Don't link `[[Raghu]]` in ordinary lines: he is the subject of everything.
 
 ## After every ingest
