@@ -15,3 +15,4 @@ Type: plans
 
 ## Find Sunflower Cafe
 - planned 2026-10-03: cross the river on 2026-10-04 and find [[Sunflower Cafe]], recommended by [[Ravi]]. (stated by Raghu, 2026-10-03; raw/2026-10-03.md)
+- done 2026-10-04: took the ferry across to [[Virupapur Gaddi]] and found [[Sunflower Cafe]]. (stated by Raghu, 2026-10-04; raw/2026-10-04.md)
