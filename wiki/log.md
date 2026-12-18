@@ -6,3 +6,4 @@
 - 2026-10-05 | raw/2026-10-05.md | new: days/2026-10-05.md, people/meera.md | updated: places/sunflower-cafe.md, plans.md, trips/october-2026-trip.md, index.md, log.md
 - 2026-10-06 | raw/2026-10-06.md | new: days/2026-10-06.md, places/vittala-temple.md | updated: people/ravi.md, people/meera.md, places/hemakuta-hill.md, plans.md, trips/october-2026-trip.md, index.md, log.md
 - 2026-10-07 | raw/2026-10-07.md | new: days/2026-10-07.md, places/annapurna-mess.md, places/matanga-hill.md | updated: places/sunflower-cafe.md, places/virupapur-gaddi.md, plans.md, trips/october-2026-trip.md, index.md, log.md
+- 2026-10-08 | raw/2026-10-08.md | new: days/2026-10-08.md, people/divya.md | updated: people/meera.md, places/annapurna-mess.md, plans.md, raghu.md, trips/october-2026-trip.md, index.md, log.md

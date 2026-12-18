@@ -23,3 +23,4 @@ Type: plans
 
 ## Sunrise at Matanga Hill
 - planned 2026-10-07: sunrise at [[Matanga Hill]] on 2026-10-08, with an alarm set for 4:45. (stated by Raghu, 2026-10-07; raw/2026-10-07.md)
+- missed 2026-10-08: slept through the alarm. (stated by Raghu, 2026-10-08; raw/2026-10-08.md)
