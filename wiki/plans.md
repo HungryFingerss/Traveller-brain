@@ -35,3 +35,6 @@ Type: plans
 ## Stop at Badami Caves
 - planned 2026-10-10: thinking of stopping at [[Badami Caves]] on the way to [[Gokarna]]; needs to check that it works with the train. (stated by Raghu, 2026-10-10; raw/2026-10-10.md)
 - dropped 2026-10-12: no time after missing the train. (stated by Raghu, 2026-10-12; raw/2026-10-12.md)
+
+## Paradise Beach trek with Anna
+- planned 2026-10-14: do the [[Paradise Beach]] trek with [[Anna]] on 2026-10-16 (Friday). (stated by Raghu, 2026-10-14; raw/2026-10-14.md)
