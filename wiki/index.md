@@ -3,6 +3,7 @@
 ## People
 - [[Ravi]] (people/ravi.md): software tester from Chennai, seat neighbour on the bus to Hosapete; gave Gokarna tips. Also called: Ravikumar
 - [[Kiran]] (people/kiran.md): owner of Sunflower Cafe, from Hubli; met 2026-10-04. Also called: Kiran bhaiya
+- [[Meera]] (people/meera.md): architecture student from Pune sketching temples; met at Sunflower Cafe 2026-10-05 via Kiran.
 
 ## Places
 - [[Majestic]] (places/majestic.md): where the overnight bus to Hosapete left from.
@@ -16,7 +17,7 @@
 - [[Half Moon Beach]] (places/half-moon-beach.md): Gokarna beach, almost empty, best per Ravi.
 - [[Kudle Beach]] (places/kudle-beach.md): Gokarna beach, start of the morning beach walk. Also called: Kudle
 - [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food.
-- [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; visited 2026-10-04.
+- [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; visited 2026-10-04 and 2026-10-05.
 - [[Virupapur Gaddi]] (places/virupapur-gaddi.md): quiet side across the river from Hampi, by ferry; visited 2026-10-04.
 
 ## Days
@@ -24,6 +25,7 @@
 - [[2026-10-02]] (days/2026-10-02.md): reached Hampi; Mango Leaf Guesthouse, Virupaksha Temple; Gokarna tips from Ravi.
 - [[2026-10-03]] (days/2026-10-03.md): sunset alone on Hemakuta Hill; Ravi's full name; plan to find Sunflower Cafe.
 - [[2026-10-04]] (days/2026-10-04.md): ferry to Virupapur Gaddi; found Sunflower Cafe; met Kiran.
+- [[2026-10-05]] (days/2026-10-05.md): back at Sunflower Cafe; met Meera via Kiran; planned Hemakuta Hill sunset for 2026-10-06.
 
 ## Trips
 - [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna.
