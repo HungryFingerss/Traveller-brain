@@ -9,6 +9,7 @@ Type: self
 - Loved [[Om Beach]] on [[2026-10-14]]. (stated by Raghu, 2026-10-14; raw/2026-10-14.md)
 - Looking back on the three weeks of the [[October 2026 Trip]], liked most: quiet places, local food, and being somewhere high at sunrise or sunset. (stated by Raghu, 2026-10-19; raw/2026-10-19.md)
 - Looking back on the three weeks of the [[October 2026 Trip]], didn't like: crowds, anywhere with a speaker, and the touristy cafes on the bazaar side in [[Hampi]]. (stated by Raghu, 2026-10-19; raw/2026-10-19.md)
+- Rates the fish in a banana leaf cooked by [[Sameer]] on [[2026-10-20]] as the best thing eaten in [[Gokarna]]. (stated by Raghu, 2026-10-20; raw/2026-10-20.md)
 
 ## Facts
 - Took three weeks off starting 2026-10-01, with no laptop and no standups. (stated by Raghu, 2026-10-01; raw/2026-10-01.md)

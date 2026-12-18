@@ -21,3 +21,4 @@ Also called: Ravikumar, R
 - Is the "R" of the 2026-10-15 entry: he is the only person in the wiki whose name starts with R, he left for [[Gokarna]] on 2026-10-10, and "R" praises [[Half Moon Beach]] as quiet, as Ravi did on 2026-10-02. (inferred: "R is here!", "He swears Half Moon is dead quiet", Ravi left for Gokarna, Ravi called Half Moon Beach almost empty, 2026-10-15; raw/2026-10-02.md, raw/2026-10-10.md, raw/2026-10-15.md)
 - Walked into [[Blue Lagoon Shack]] on the afternoon of [[2026-10-15]]; is staying two huts down from Raghu. (stated by Raghu, 2026-10-15; raw/2026-10-15.md)
 - Suggested going to [[Half Moon Beach]] together. (said by [[Ravi]], 2026-10-15; raw/2026-10-15.md)
+- Watched the sunset on [[Kudle Beach]] with Raghu, [[Sameer]] and [[Anna]] on [[2026-10-20]]. (stated by Raghu, 2026-10-20; raw/2026-10-20.md)

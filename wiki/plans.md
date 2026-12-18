@@ -44,3 +44,6 @@ Type: plans
 ## Half Moon Beach with Ravi
 - planned 2026-10-15: maybe go to [[Half Moon Beach]] with [[Ravi]] on 2026-10-16, after the [[Paradise Beach]] trek; suggested by [[Ravi]], who says it is dead quiet. (stated by Raghu, 2026-10-15; raw/2026-10-15.md)
 - done 2026-10-16: went to [[Half Moon Beach]] in the afternoon when the rain stopped, found it packed and left after 20 minutes (see [[2026-10-16]]); ⚠ the journal does not say whether [[Ravi]] came along. (stated by Raghu, 2026-10-16; raw/2026-10-16.md)
+
+## Next stop after Gokarna, maybe Udupi
+- planned 2026-10-20: not sure where to go after [[Gokarna]]; maybe [[Udupi]]. (stated by Raghu, 2026-10-20; raw/2026-10-20.md)
