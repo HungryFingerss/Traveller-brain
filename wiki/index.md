@@ -7,23 +7,23 @@
 - [[Divya]] (people/divya.md): Meera's cousin, called Divi by Meera; sunset at Hemakuta Hill 2026-10-06, talking about Pune and college; met with Meera at Annapurna Mess 2026-10-08; Matanga Hill sunrise 2026-10-10. Also called: Divi
 - [[Hanumappa]] (people/hanumappa.md): boatman; coracle ride on the Tungabhadra 2026-10-09. Also called: the boatman
 - [[Sameer]] (people/sameer.md): runs Blue Lagoon Shack on Kudle Beach; made coffee on arrival 2026-10-13.
-- [[Anna]] (people/anna.md): from Hamburg, travelling India for four months; met at a cafe on Om Beach 2026-10-14; Paradise Beach trek planned with her for 2026-10-16.
+- [[Anna]] (people/anna.md): from Hamburg, travelling India for four months; met at a cafe on Om Beach 2026-10-14; Paradise Beach trek planned for 2026-10-16, rained off, done together 2026-10-18.
 
 ## Places
 - [[Majestic]] (places/majestic.md): where the overnight bus to Hosapete left from.
 - [[Hosapete]] (places/hosapete.md): bus destination, the way in to Hampi; reached 2026-10-02; missed the 2026-10-12 train to Gokarna Road from its station, left by overnight sleeper bus that evening.
 - [[Hampi]] (places/hampi.md): first stop of the October 2026 Trip; visited 2026-10-02.
-- [[Gokarna]] (places/gokarna.md): stop after Hampi; beaches and beach walk per Ravi; reached 2026-10-13.
+- [[Gokarna]] (places/gokarna.md): stop after Hampi; beaches and beach walk per Ravi, walk confirmed to fit in one morning 2026-10-18; reached 2026-10-13.
 - [[Gokarna Road]] (places/gokarna-road.md): railway stop for Gokarna; train from Hosapete booked for 2026-10-12.
 - [[Mango Leaf Guesthouse]] (places/mango-leaf-guesthouse.md): guesthouse near the bazaar in Hampi, 600 a night.
 - [[Virupaksha Temple]] (places/virupaksha-temple.md): huge temple in Hampi with an elephant.
 - [[Vittala Temple]] (places/vittala-temple.md): temple in Hampi with the stone chariot; visited 2026-10-06 with Ravi. Also called: Vittala temple
 - [[Hemakuta Hill]] (places/hemakuta-hill.md): hill in Hampi; sunsets on 2026-10-03 (alone) and 2026-10-06 (with Divya, corrected from Meera). Also called: Hemakuta hill, Hemakuta
-- [[Om Beach]] (places/om-beach.md): Gokarna beach, crowded and overrated per Ravi, but neither on 2026-10-14 (conflict); two curves like the Om symbol; visited 2026-10-14, met Anna. Also called: Om beach
-- [[Half Moon Beach]] (places/half-moon-beach.md): Gokarna beach, almost empty, best, dead quiet per Ravi, but packed with a college group on 2026-10-16 (conflict); visited 2026-10-16, left after 20 minutes.
-- [[Kudle Beach]] (places/kudle-beach.md): calm Gokarna beach, start of the morning beach walk; Blue Lagoon Shack is here; headland walk to Om Beach; visited 2026-10-13 and 2026-10-14. Also called: Kudle, Kudle beach
+- [[Om Beach]] (places/om-beach.md): Gokarna beach, crowded and overrated per Ravi, but neither on 2026-10-14 (conflict); two curves like the Om symbol; visited 2026-10-14, met Anna; passed through on the trek 2026-10-18. Also called: Om beach
+- [[Half Moon Beach]] (places/half-moon-beach.md): Gokarna beach, almost empty, best, dead quiet per Ravi, but packed with a college group on 2026-10-16 (conflict); visited 2026-10-16, left after 20 minutes; passed through on the trek 2026-10-18.
+- [[Kudle Beach]] (places/kudle-beach.md): calm Gokarna beach, start of the morning beach walk; Blue Lagoon Shack is here; headland walk to Om Beach; visited 2026-10-13, 2026-10-14 and 2026-10-18 (start of the trek with Anna). Also called: Kudle, Kudle beach
 - [[Blue Lagoon Shack]] (places/blue-lagoon-shack.md): hut on Kudle Beach, 20 steps from the water, run by Sameer; stayed from 2026-10-13; Ravi walked in 2026-10-15.
-- [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food.
+- [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food or water to buy (confirmed 2026-10-18); visited 2026-10-18 at the end of the trek with Anna.
 - [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; closed every Wednesday (Kiran's day off, corrected 2026-10-10); visited 2026-10-04, 2026-10-05 and 2026-10-10; found closed 2026-10-07.
 - [[Virupapur Gaddi]] (places/virupapur-gaddi.md): quiet side across the river from Hampi, by ferry; visited 2026-10-04 and 2026-10-07.
 - [[Annapurna Mess]] (places/annapurna-mess.md): tiny local place in Hampi near the bus stand; plain thali 90 rupees, ragi mudde meal; visited 2026-10-07 and 2026-10-08.
@@ -47,9 +47,10 @@
 - [[2026-10-14]] (days/2026-10-14.md): walked over the headland from Kudle Beach to Om Beach, loved it; met Anna; planned Paradise Beach trek for 2026-10-16.
 - [[2026-10-15]] (days/2026-10-15.md): Ravi turned up at Blue Lagoon Shack, staying two huts down; maybe Half Moon Beach with him on 2026-10-16.
 - [[2026-10-16]] (days/2026-10-16.md): heavy rain, Paradise Beach trek cancelled; Half Moon Beach in the afternoon, packed with a college group, left after 20 minutes.
+- [[2026-10-18]] (days/2026-10-18.md): full trek Kudle -> Om -> Half Moon -> Paradise with Anna, about 3 hours, done before lunch; nothing to buy at Paradise Beach, carried 2 litres of water each.
 
 ## Trips
-- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped; reached Gokarna 2026-10-13, staying at Blue Lagoon Shack on Kudle Beach; Ravi there from 2026-10-15; Paradise Beach trek rained off 2026-10-16).
+- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped; reached Gokarna 2026-10-13, staying at Blue Lagoon Shack on Kudle Beach; Ravi there from 2026-10-15; Paradise Beach trek rained off 2026-10-16, done with Anna 2026-10-18).
 
 ## Other
 - [[Plans]] (plans.md): every plan and its status.

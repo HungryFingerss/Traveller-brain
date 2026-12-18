@@ -39,6 +39,7 @@ Type: plans
 ## Paradise Beach trek with Anna
 - planned 2026-10-14: do the [[Paradise Beach]] trek with [[Anna]] on 2026-10-16 (Friday). (stated by Raghu, 2026-10-14; raw/2026-10-14.md)
 - dropped 2026-10-16: cancelled because of heavy rain all morning; the path over the rocks would have been dangerous (see [[2026-10-16]]). (stated by Raghu, 2026-10-16; raw/2026-10-16.md)
+- done 2026-10-18: did the full trek with [[Anna]], [[Kudle Beach]] -> [[Om Beach]] -> [[Half Moon Beach]] -> [[Paradise Beach]], in about 3 hours, before lunch (see [[2026-10-18]]). (stated by Raghu, 2026-10-18; raw/2026-10-18.md)
 
 ## Half Moon Beach with Ravi
 - planned 2026-10-15: maybe go to [[Half Moon Beach]] with [[Ravi]] on 2026-10-16, after the [[Paradise Beach]] trek; suggested by [[Ravi]], who says it is dead quiet. (stated by Raghu, 2026-10-15; raw/2026-10-15.md)

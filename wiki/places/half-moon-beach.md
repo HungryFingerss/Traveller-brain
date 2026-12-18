@@ -12,3 +12,4 @@ In: [[Gokarna]]
 
 ## Visits
 - 2026-10-16: visited in the afternoon after the rain stopped; found it packed and left after 20 minutes. (stated by Raghu, 2026-10-16; raw/2026-10-16.md)
+- 2026-10-18: visited; passed through on the trek from [[Kudle Beach]] to [[Paradise Beach]] with [[Anna]]. (stated by Raghu, 2026-10-18; raw/2026-10-18.md)
