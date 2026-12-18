@@ -179,8 +179,8 @@ Type: self
 - Likes quiet cafes more than busy ones. (stated by Raghu, 2025-03-04; raw/2025-03-04.md)
 
 ## Facts
-- has a job
-- keeps a journal 
+- Has an office job. (inferred: "back to the office on Monday", 2025-03-04; raw/2025-03-04.md)
+- Keeps a journal while travelling. (stated by Raghu, 2025-03-04; raw/2025-03-04.md)
 ```
 
 **index.md** (paths are relative to `wiki/`; a page with no other names has no `Also called:`)
