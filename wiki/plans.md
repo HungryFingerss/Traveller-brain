@@ -25,6 +25,10 @@ Type: plans
 ## Sunrise at Matanga Hill
 - planned 2026-10-07: sunrise at [[Matanga Hill]] on 2026-10-08, with an alarm set for 4:45. (stated by Raghu, 2026-10-07; raw/2026-10-07.md)
 - missed 2026-10-08: slept through the alarm. (stated by Raghu, 2026-10-08; raw/2026-10-08.md)
+- done 2026-10-10: watched the sunrise at [[Matanga Hill]] on [[2026-10-10]] with [[Meera]] and [[Divya]]. (stated by Raghu, 2026-10-10; raw/2026-10-10.md)
 
 ## Train to Gokarna Road
 - planned 2026-10-09: ticket booked for the train from [[Hosapete]] to [[Gokarna Road]] on 2026-10-12 at 6:40 am. (stated by Raghu, 2026-10-09; raw/2026-10-09.md)
+
+## Stop at Badami Caves
+- planned 2026-10-10: thinking of stopping at [[Badami Caves]] on the way to [[Gokarna]]; needs to check that it works with the train. (stated by Raghu, 2026-10-10; raw/2026-10-10.md)
