@@ -11,4 +11,5 @@ In: [[Hampi]]
 
 ## Visits
 - 2026-10-03: visited, alone, for sunset; sat on a rock for an hour. (stated by Raghu, 2026-10-03; raw/2026-10-03.md)
-- 2026-10-06: visited for sunset with [[Meera]]. (stated by Raghu, 2026-10-06; raw/2026-10-06.md)
+- 2026-10-06: visited for sunset with [[Divya]]; [[Meera]] stayed back with a headache. (stated by Raghu, 2026-10-09; raw/2026-10-09.md)
+  - corrected 2026-10-09, before: 2026-10-06: visited for sunset with [[Meera]]. (stated by Raghu, 2026-10-06; raw/2026-10-06.md)
