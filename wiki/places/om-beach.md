@@ -14,3 +14,4 @@ In: [[Gokarna]]
 
 ## Visits
 - 2026-10-14: visited; walked over from [[Kudle Beach]] and met [[Anna]] at a cafe here. (stated by Raghu, 2026-10-14; raw/2026-10-14.md)
+- 2026-10-18: visited; passed through on the trek from [[Kudle Beach]] to [[Paradise Beach]] with [[Anna]]. (stated by Raghu, 2026-10-18; raw/2026-10-18.md)
