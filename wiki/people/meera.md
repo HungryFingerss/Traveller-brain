@@ -1,0 +1,11 @@
+# Meera
+
+Type: person
+
+## Facts
+- Met at [[Sunflower Cafe]] on [[2026-10-05]], introduced by [[Kiran]]. (stated by Raghu, 2026-10-05; raw/2026-10-05.md)
+- Travelling solo from Pune. (stated by Raghu, 2026-10-05; raw/2026-10-05.md)
+- Sketching all the temples; her sketchbook is "unreal". (stated by Raghu, 2026-10-05; raw/2026-10-05.md)
+- Is in her final year of architecture. (said by [[Meera]], 2026-10-05; raw/2026-10-05.md)
+- Is there with her cousin, who arrives on 2026-10-06. (stated by Raghu, 2026-10-05; raw/2026-10-05.md)
+- Planned a sunset at [[Hemakuta Hill]] with Raghu for 2026-10-06 (see [[Plans]]). (stated by Raghu, 2026-10-05; raw/2026-10-05.md)
