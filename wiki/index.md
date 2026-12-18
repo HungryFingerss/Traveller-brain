@@ -24,6 +24,7 @@
 - [[Kudle Beach]] (places/kudle-beach.md): calm Gokarna beach, start of the morning beach walk; Blue Lagoon Shack is here; headland walk to Om Beach; visited 2026-10-13, 2026-10-14 and 2026-10-18 (start of the trek with Anna). Also called: Kudle, Kudle beach
 - [[Blue Lagoon Shack]] (places/blue-lagoon-shack.md): hut on Kudle Beach, 20 steps from the water, run by Sameer; stayed from 2026-10-13; Ravi walked in 2026-10-15.
 - [[Paradise Beach]] (places/paradise-beach.md): Gokarna beach, shacks demolished, no food or water to buy (confirmed 2026-10-18); visited 2026-10-18 at the end of the trek with Anna.
+- [[Mahabaleshwar Temple]] (places/mahabaleshwar-temple.md): temple in the town of Gokarna; visited the morning of 2026-10-19. Also called: the Mahabaleshwar temple
 - [[Sunflower Cafe]] (places/sunflower-cafe.md): cafe in Virupapur Gaddi run by Kiran, recommended by Ravi; closed every Wednesday (Kiran's day off, corrected 2026-10-10); visited 2026-10-04, 2026-10-05 and 2026-10-10; found closed 2026-10-07.
 - [[Virupapur Gaddi]] (places/virupapur-gaddi.md): quiet side across the river from Hampi, by ferry; visited 2026-10-04 and 2026-10-07.
 - [[Annapurna Mess]] (places/annapurna-mess.md): tiny local place in Hampi near the bus stand; plain thali 90 rupees, ragi mudde meal; visited 2026-10-07 and 2026-10-08.
@@ -48,10 +49,11 @@
 - [[2026-10-15]] (days/2026-10-15.md): Ravi turned up at Blue Lagoon Shack, staying two huts down; maybe Half Moon Beach with him on 2026-10-16.
 - [[2026-10-16]] (days/2026-10-16.md): heavy rain, Paradise Beach trek cancelled; Half Moon Beach in the afternoon, packed with a college group, left after 20 minutes.
 - [[2026-10-18]] (days/2026-10-18.md): full trek Kudle -> Om -> Half Moon -> Paradise with Anna, about 3 hours, done before lunch; nothing to buy at Paradise Beach, carried 2 litres of water each.
+- [[2026-10-19]] (days/2026-10-19.md): lazy day; Mahabaleshwar Temple in the morning; looked back on likes and dislikes of the three weeks.
 
 ## Trips
-- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped; reached Gokarna 2026-10-13, staying at Blue Lagoon Shack on Kudle Beach; Ravi there from 2026-10-15; Paradise Beach trek rained off 2026-10-16, done with Anna 2026-10-18).
+- [[October 2026 Trip]] (trips/october-2026-trip.md): three weeks off from 2026-10-01; Hampi, then Gokarna (train missed 2026-10-12, left by overnight sleeper bus; Badami Caves stop dropped; reached Gokarna 2026-10-13, staying at Blue Lagoon Shack on Kudle Beach; Ravi there from 2026-10-15; Paradise Beach trek rained off 2026-10-16, done with Anna 2026-10-18; looked back on the trip 2026-10-19).
 
 ## Other
 - [[Plans]] (plans.md): every plan and its status.
-- [[Raghu]] (raghu.md): what Raghu likes and does.
+- [[Raghu]] (raghu.md): what Raghu likes and does, including his look back at the trip's likes and dislikes.
