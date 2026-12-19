@@ -41,11 +41,13 @@ def write_results(results, version, commit, minutes):
         f"Wiki at commit `{commit}`, asked {time.strftime('%Y-%m-%d %H:%M')}, {minutes:.0f} min. "
         "Not marked yet: that's mini plan 6.",
         "",
-        "| Q | steps | tools |",
-        "|---|---|---|",
+        "| Q | steps | tools | unopened sources | prompt chars |",
+        "|---|---|---|---|---|",
     ]
     for number, result in enumerate(results, start=1):
-        lines.append(f"| {number} | {result['steps']} | {tool_counts(result['calls'])} |")
+        unopened = f"{len(result['unopened_sources'])} of {len(result['sources'])}"
+        lines.append(f"| {number} | {result['steps']} | {tool_counts(result['calls'])} | {unopened} "
+                     f"| {result['prompt_chars']:,} |")
     for number, result in enumerate(results, start=1):
         lines += ["", f"## Q{number}. {result['question']}", ""]
         lines.append(f"**Answer:** {result['answer'] or '(no answer: stopped at the step cap)'}")
@@ -55,6 +57,9 @@ def write_results(results, version, commit, minutes):
             sources += f" (⚠ not real pages: {', '.join(result['unknown_sources'])})"
         lines.append(f"**Sources:** {sources}")
         lines.append("")
+        if result["unopened_sources"]:
+            lines.append(f"**Not opened** (cited, but known only from the index): {', '.join(result['unopened_sources'])}")
+            lines.append("")
         lines.append(f"**Steps:** {result['steps']}: {' → '.join(result['calls'] + ['answer'])}")
         lines.append("")
         lines.append(f"**Trace:** {result['trace']}")

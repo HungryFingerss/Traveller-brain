@@ -1,4 +1,5 @@
 import json
+import re
 import sys
 import time
 from pathlib import Path
@@ -14,6 +15,7 @@ from tools import TOOLS, find_title, load_pages
 ROOT = Path(__file__).resolve().parent.parent
 TRACES = ROOT / "traces" / "ask"
 MAX_STEPS = 8          # model calls; steps 1-7 may use a tool, step 8 must answer
+LINE_FROM = re.compile(r"^\[\[(.+?)\]\]: ", re.MULTILINE)   # backlinks and search lines start with "[[Page]]: "
 
 TASK = """<task>
 This is step {step} of {max}. Reply with one JSON object only: a tool call, or the answer. No other text, no code fences.
@@ -36,18 +38,32 @@ def build_prompt(rules, index_text, question, steps, step_no):
     return "\n\n".join(parts)
 
 
+def pages_seen(pages, tool, arg, result):
+    # Which pages' own text did this result show the model? read_page: that page.
+    # backlinks and search: every page a line came from. Seeing a page's index line doesn't count.
+    if tool == "read_page":
+        title = find_title(pages, arg)
+        return {title} if title else set()
+    if tool in ("backlinks", "search"):
+        return set(LINE_FROM.findall(result))
+    return set()
+
+
 def run_tool(pages, data):
     # One step from a reply that isn't an answer: run the tool, or say what was wrong with the reply.
     why = str(data.get("why", ""))
     tool = data.get("tool")
     arg = str(data.get("arg", ""))
     if tool not in TOOLS:
-        return {"why": why, "call": f"{tool}(\"{arg}\")", "result": "error: unknown tool; use read_page, backlinks or search"}
-    return {"why": why, "call": f'{tool}("{arg}")', "result": TOOLS[tool](pages, arg)}
+        return {"why": why, "call": f"{tool}(\"{arg}\")", "result": "error: unknown tool; use read_page, backlinks or search",
+                "seen": set()}
+    result = TOOLS[tool](pages, arg)
+    return {"why": why, "call": f'{tool}("{arg}")', "result": result, "seen": pages_seen(pages, tool, arg, result)}
 
 
 def ask_brain(question, label=""):
-    # Returns {"question", "answer" (None if it hit the step cap), "sources", "unknown_sources", "steps", "calls", "trace"}
+    # Returns {"question", "answer" (None if it hit the step cap), "sources", "unknown_sources", "unopened_sources",
+    #          "steps", "calls", "prompt_chars", "trace"}
     rules = (ROOT / "ASK.md").read_text(encoding="utf-8")
     index_text = (ROOT / "wiki" / "index.md").read_text(encoding="utf-8")
     pages = load_pages()
@@ -56,8 +72,10 @@ def ask_brain(question, label=""):
 
     steps = []
     answer, sources = None, []
+    prompt_chars = 0                      # everything sent, all steps together: a rough measure of cost
     for step_no in range(1, MAX_STEPS + 1):
         prompt = build_prompt(rules, index_text, question, steps, step_no)
+        prompt_chars += len(prompt)
         (trace_dir / f"step{step_no}_prompt.md").write_text(prompt, encoding="utf-8")
         started = time.time()
         reply = ask(prompt)
@@ -86,13 +104,20 @@ def ask_brain(question, label=""):
         steps.append(step)
         print(f"  step {step_no}: {step['call']}  ({seconds:.0f} s)")
 
+    seen = set()                          # every page whose own text some step showed the model
+    for step in steps:
+        seen |= step["seen"]
+    real = [source for source in sources if find_title(pages, source) is not None]
     result = {
         "question": question,
         "answer": answer,
         "sources": sources,
         "unknown_sources": [source for source in sources if find_title(pages, source) is None],
+        # real pages it cited but never saw any text of: it only knew them from the index
+        "unopened_sources": [source for source in real if find_title(pages, source) not in seen],
         "steps": step_no,
         "calls": [step["call"] for step in steps],
+        "prompt_chars": prompt_chars,
         "trace": trace_dir.relative_to(ROOT).as_posix(),
     }
     (trace_dir / "result.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -109,7 +134,9 @@ def main():
     print(f"\nsources: {', '.join(result['sources']) or 'none'}")
     if result["unknown_sources"]:
         print(f"not real pages: {', '.join(result['unknown_sources'])}")
-    print(f"steps: {result['steps']}   trace: {result['trace']}")
+    if result["unopened_sources"]:
+        print(f"cited but never opened: {', '.join(result['unopened_sources'])}")
+    print(f"steps: {result['steps']}   prompt chars: {result['prompt_chars']:,}   trace: {result['trace']}")
 
 
 if __name__ == "__main__":

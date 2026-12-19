@@ -6,7 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WIKI = ROOT / "wiki"
-SKIP = ("index.md", "log.md")     # the model already has the index, and the log is only noise
+SKIP = ("index.md", "log.md", "index_full.md")   # the model already has the index, the log is only noise,
+                                                  # and index_full.md is mini plan 4b's copy of the old index
 SEARCH_CAP = 30                   # at most this many lines from search
 BACKLINKS_CAP = 60                # and from backlinks
 
