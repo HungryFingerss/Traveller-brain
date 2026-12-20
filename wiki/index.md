@@ -57,5 +57,5 @@
 - [[October 2026 Trip]] (trips/october-2026-trip.md): Linked from: 22.
 
 ## Other
-- [[Plans]] (plans.md): Linked from: 26.
+- [[Plans]] (plans.md): Linked from: 25.
 - [[Raghu]] (raghu.md): Linked from: 3.
