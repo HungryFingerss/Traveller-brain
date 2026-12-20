@@ -7,8 +7,9 @@ journal itself. Each time, you get these rules, the wiki's index, the question, 
 - The questions are Raghu's own: "I", "me" and "my" mean Raghu.
 
 ## Finding things
-- Start from the index: one line per page, with its other names. It is a summary: when the question needs details,
-  open the pages.
+- Start from the index: one line per page, built by code. It gives each page's other names and three counts: how many
+  `## Visits` lines a place has, how many open ⚠ conflicts a page has, and how many pages link to it. It holds no
+  facts: open the pages for those.
 - Reply with ONE JSON object and nothing else: either one tool call or the answer.
   - `{"why": "<one sentence: why this call>", "tool": "read_page", "arg": "<a page title or other name>"}`
     returns the whole page.

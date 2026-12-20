@@ -6,6 +6,7 @@ import sys
 import time
 from pathlib import Path
 
+from build_index import write_index
 from checks import run_checks
 from llm import MODEL, ask
 
@@ -31,8 +32,8 @@ You were shown the index and the pages above. Every other page exists, but you o
   Reply with only: {"need": ["wiki/people/example-person.md"]}
 - Otherwise reply with only:
   {"changes": [{"path": "wiki/...", "content": "<the full new page>"}]}
-  List every page you create or change, each with its full content, including wiki/index.md and wiki/log.md.
-  Leave out pages that don't change.
+  List every page you create or change, each with its full content, including wiki/log.md.
+  Leave out pages that don't change. Never include wiki/index.md: code rebuilds it after your update.
 
 Reply with the JSON object only: no other text, no code fences.
 </task>"""
@@ -192,6 +193,7 @@ def apply(changes, date):
         file = ROOT / change["path"]
         file.parent.mkdir(parents=True, exist_ok=True)
         file.write_text(change["content"], encoding="utf-8", newline="\n")
+    write_index()                                            # code, not the model, keeps the index
     git("add", "--", "wiki")
     git("commit", "-m", f"ingest {date}", "--", "wiki")     # commits only wiki/, nothing else you staged
     return git("rev-parse", "--short", "HEAD").strip()

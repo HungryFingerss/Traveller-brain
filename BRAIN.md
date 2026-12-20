@@ -18,7 +18,7 @@ that day adds, following these rules exactly.
   - `wiki/trips/<name>.md`: one page per trip
   - `wiki/plans.md`: every plan and its status
   - `wiki/raghu.md`: Raghu himself: what he likes and what he does
-  - `wiki/index.md`: every page, one line each
+  - `wiki/index.md`: every page, one line each. Code builds it after every update: never write it
   - `wiki/log.md`: one line per ingest
 - One thing = one page = one link name. Other names for it go on its `Also called:` line.
 - The page title is its link name, and the file name comes from the title: lowercase, spaces become hyphens, other
@@ -99,8 +99,6 @@ that day adds, following these rules exactly.
 - Don't link `[[Raghu]]` in ordinary lines: he is the subject of everything.
 
 ## After every ingest
-- index.md: one line for every page, under its type heading (People, Places, Days, Trips, Other), with the page's
-  `Also called:` names. Update the line of every page you changed.
 - log.md: add one line: the journal date, the raw file, the pages created and the pages updated.
 
 ## Page formats
@@ -186,29 +184,8 @@ Type: self
 - Keeps a journal while travelling. (stated by Raghu, 2025-03-04; raw/2025-03-04.md)
 ```
 
-**index.md** (paths are relative to `wiki/`; a page with no other names has no `Also called:`)
-```
-# Index
-
-## People
-- [[Example Person]] (people/example-person.md): runs [[Example Cafe]]. Also called: EP, the cafe owner
-
-## Places
-- [[Example Cafe]] (places/example-cafe.md): small cafe in [[Example Town]]. Also called: the blue cafe
-
-## Days
-- [[2025-03-04]] (days/2025-03-04.md): arrived in Example Town; met Example Person.
-
-## Trips
-- [[Example Trip]] (trips/example-trip.md): 2025-03-03 to 2025-03-08, based in Example Town.
-
-## Other
-- [[Plans]] (plans.md): every plan and its status.
-- [[Raghu]] (raghu.md): what Raghu likes and does.
-```
-
 **log.md**
 ```
 # Log
-- 2025-03-04 | raw/2025-03-04.md | new: people/example-person.md, places/example-cafe.md, days/2025-03-04.md | updated: plans.md, index.md
+- 2025-03-04 | raw/2025-03-04.md | new: people/example-person.md, places/example-cafe.md, days/2025-03-04.md | updated: plans.md
 ```

@@ -44,6 +44,8 @@ def check_paths(changes):
         path = change["path"]
         if not path.startswith("wiki/") or ".." in path.split("/") or "\\" in path or not path.endswith(".md"):
             problems.append(f"{path}: not a .md file inside wiki/")
+        if path == "wiki/index.md":
+            problems.append(f"{path}: built by code after every update; don't write it")
         if path in seen:
             problems.append(f"{path}: listed twice")
         seen.add(path)
@@ -164,6 +166,7 @@ if __name__ == "__main__":
         "good: adds a fact": proposal(old[person] + new_fact),
         "good: a proper correction": proposal(corrected),
         "bad: path outside wiki/": proposal(old[person] + new_fact, extra=[{"path": "raw/2025-03-04.md", "content": "x\n"}]),
+        "bad: writes index.md": proposal(old[person] + new_fact, extra=[{"path": "wiki/index.md", "content": "# Index\n"}]),
         "bad: fact with no source": proposal(old[person] + "- Has a sister.\n"),
         "bad: link to a missing page": proposal(old[person] + f"- Sister of [[Other Person]]. {src}\n"),
         "bad: fact quietly dropped": proposal(old[person].replace(cafe_line, "") + new_fact),
