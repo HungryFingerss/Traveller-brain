@@ -30,7 +30,7 @@
 - [[Tungabhadra]] (places/tungabhadra.md): Visits: 1. Linked from: 2.
 - [[Udupi]] (places/udupi.md): Visits: 0. Linked from: 3.
 - [[Virupaksha Temple]] (places/virupaksha-temple.md): Visits: 1. Linked from: 2.
-- [[Virupapur Gaddi]] (places/virupapur-gaddi.md): Visits: 2. Linked from: 6.
+- [[Virupapur Gaddi]] (places/virupapur-gaddi.md): Visits: 2. Linked from: 5.
 - [[Vittala Temple]] (places/vittala-temple.md): Visits: 1. Linked from: 2. Also called: Vittala temple
 
 ## Days
