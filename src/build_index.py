@@ -1,7 +1,7 @@
 import sys
 from pathlib import Path
 
-from checks import bullets, title
+from checks import bullets, title, visit_lines
 
 # Mini plan 5, part A: wiki/index.md is built by code from the pages, so it can't drift or invent.
 #   python src/build_index.py
@@ -28,17 +28,6 @@ def load_pages():
     return pages
 
 
-def visits(content):
-    # How many top-level lines sit under the "## Visits" heading (up to the next "## " heading).
-    count, inside = 0, False
-    for line in content.splitlines():
-        if line.startswith("## "):
-            inside = line.strip() == "## Visits"
-        elif inside and line.startswith("- "):
-            count += 1
-    return count
-
-
 def also_called(content):
     for line in content.splitlines():
         if line.startswith("Also called:"):
@@ -51,7 +40,7 @@ def index_line(path, pages):
     link = f"[[{title(content) or Path(path).stem}]]"
     parts = []
     if path.startswith("places/"):
-        parts.append(f"Visits: {visits(content)}.")          # 0 too: a place he planned but never went to
+        parts.append(f"Visits: {len(visit_lines(content))}.")   # 0 too: a place he planned but never went to
     conflicts = sum(text.startswith("⚠ conflict:") for text in bullets(content))
     if conflicts:
         parts.append(f"⚠ {conflicts}.")

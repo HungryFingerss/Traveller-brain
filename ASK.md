@@ -28,6 +28,9 @@ journal itself. Each time, you get these rules, the wiki's index, the question, 
 - A line with an indented `corrected <date>, before: ...` under it was corrected: the upper line is the true one.
   Mention the correction when it matters to the question ("first written as X, corrected on <date>").
 - A `⚠ conflict:` line means two sources disagree. Give both sides and who said each. Don't pick a winner.
+- A `resolved <date>:` line closed a conflict with newer evidence: give its answer and why. The old claim is kept
+  under it after `before: `; mention it when it matters.
+- `evidence:` lines under a fact are the moments that show it.
 - If the pages don't hold the answer, or only part of it, say so plainly: "the brain doesn't know" (for that part).
 - A date with no day page has no journal entry: nothing is known about that day.
 - Keep it short: answer the question, nothing more.
