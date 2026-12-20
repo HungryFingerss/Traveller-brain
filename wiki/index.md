@@ -26,7 +26,7 @@
 - [[Matanga Hill]] (places/matanga-hill.md): Visits: 1. Linked from: 6. Also called: Matanga hill
 - [[Om Beach]] (places/om-beach.md): Visits: 2. ⚠ 1. Linked from: 8. Also called: Om beach
 - [[Paradise Beach]] (places/paradise-beach.md): Visits: 1. Linked from: 12.
-- [[Sunflower Cafe]] (places/sunflower-cafe.md): Visits: 4. ⚠ 1. Linked from: 12.
+- [[Sunflower Cafe]] (places/sunflower-cafe.md): Visits: 4. Linked from: 12.
 - [[Tungabhadra]] (places/tungabhadra.md): Visits: 1. Linked from: 2.
 - [[Udupi]] (places/udupi.md): Visits: 0. Linked from: 3.
 - [[Virupaksha Temple]] (places/virupaksha-temple.md): Visits: 1. Linked from: 2.
@@ -43,7 +43,7 @@
 - [[2026-10-07]] (days/2026-10-07.md): Linked from: 1.
 - [[2026-10-08]] (days/2026-10-08.md): Linked from: 3.
 - [[2026-10-09]] (days/2026-10-09.md): Linked from: 5.
-- [[2026-10-10]] (days/2026-10-10.md): Linked from: 7.
+- [[2026-10-10]] (days/2026-10-10.md): Linked from: 8.
 - [[2026-10-12]] (days/2026-10-12.md): Linked from: 4.
 - [[2026-10-13]] (days/2026-10-13.md): Linked from: 3.
 - [[2026-10-14]] (days/2026-10-14.md): Linked from: 3.
