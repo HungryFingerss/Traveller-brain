@@ -18,12 +18,13 @@ def page_title(content):
     return None
 
 
-def load_pages():
+def load_pages(wiki=WIKI):
     # Every page, read once: {title: {"path": "people/ravi.md", "content": "...", "names": ["ravi", "ravikumar", "r"]}}
     # "names" = the title plus every "Also called:" name, in lowercase, so case never matters.
+    # wiki: today's wiki/ unless told otherwise (time_travel.py passes an old copy of it).
     pages = {}
-    for file in sorted(WIKI.rglob("*.md")):
-        path = file.relative_to(WIKI).as_posix()
+    for file in sorted(wiki.rglob("*.md")):
+        path = file.relative_to(wiki).as_posix()
         if path in SKIP:
             continue
         content = file.read_text(encoding="utf-8")

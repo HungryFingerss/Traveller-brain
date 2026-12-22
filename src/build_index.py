@@ -18,11 +18,12 @@ SKIP = ("index.md", "log.md")
 SECTIONS = [("People", "people/"), ("Places", "places/"), ("Days", "days/"), ("Trips", "trips/")]   # the rest: Other
 
 
-def load_pages():
+def load_pages(wiki=WIKI):
     # {path: content} for every page, with paths relative to wiki/: {"people/ravi.md": "# Ravi\n..."}
+    # wiki: today's wiki/ unless told otherwise (time_travel.py passes an old copy of it).
     pages = {}
-    for file in sorted(WIKI.rglob("*.md")):
-        path = file.relative_to(WIKI).as_posix()
+    for file in sorted(wiki.rglob("*.md")):
+        path = file.relative_to(wiki).as_posix()
         if path not in SKIP:
             pages[path] = file.read_text(encoding="utf-8")
     return pages
@@ -52,8 +53,8 @@ def index_line(path, pages):
     return line
 
 
-def build_index():
-    pages = load_pages()
+def build_index(wiki=WIKI):
+    pages = load_pages(wiki)
     lines = ["# Index"]
     used = set()
     for heading, folder in SECTIONS:
@@ -64,9 +65,9 @@ def build_index():
     return "\n".join(lines) + "\n"
 
 
-def write_index():
-    text = build_index()
-    (WIKI / "index.md").write_text(text, encoding="utf-8", newline="\n")
+def write_index(wiki=WIKI):
+    text = build_index(wiki)
+    (wiki / "index.md").write_text(text, encoding="utf-8", newline="\n")
     return text
 
 

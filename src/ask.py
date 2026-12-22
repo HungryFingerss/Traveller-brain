@@ -6,7 +6,7 @@ from pathlib import Path
 
 from ingest import cut_json
 from llm import MODEL, ask
-from tools import TOOLS, find_title, load_pages
+from tools import TOOLS, WIKI, find_title, load_pages
 
 # Ask the brain one question: the model navigates the wiki with three tools, one call per step, then answers.
 #   python src/ask.py "How do I know Meera?"
@@ -61,12 +61,13 @@ def run_tool(pages, data):
     return {"why": why, "call": f'{tool}("{arg}")', "result": result, "seen": pages_seen(pages, tool, arg, result)}
 
 
-def ask_brain(question, label=""):
+def ask_brain(question, label="", wiki=WIKI):
     # Returns {"question", "answer" (None if it hit the step cap), "sources", "unknown_sources", "unopened_sources",
     #          "steps", "calls", "prompt_chars", "trace"}
+    # wiki: today's wiki/ unless told otherwise. The rules (ASK.md) are always today's.
     rules = (ROOT / "ASK.md").read_text(encoding="utf-8")
-    index_text = (ROOT / "wiki" / "index.md").read_text(encoding="utf-8")
-    pages = load_pages()
+    index_text = (wiki / "index.md").read_text(encoding="utf-8")
+    pages = load_pages(wiki)
     trace_dir = TRACES / (time.strftime("%Y-%m-%d_%H-%M-%S") + (f"_{label}" if label else ""))
     trace_dir.mkdir(parents=True)
 

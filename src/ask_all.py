@@ -1,3 +1,4 @@
+import json
 import sys
 import time
 from collections import Counter
@@ -66,6 +67,8 @@ def write_results(results, version, commit, minutes):
     path = RESULTS / f"answers_{version}.md"
     RESULTS.mkdir(exist_ok=True)
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    # the same results as JSON, so mark_answers.py gets each answer's exact text (the .md is for reading)
+    (RESULTS / f"answers_{version}.json").write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
     return path
 
 

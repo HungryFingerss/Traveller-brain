@@ -1,0 +1,212 @@
+[
+  {
+    "question": "Who have I met since 1 October, and where did I meet each one?",
+    "answer": "People you met since 1 October 2026:\n- Ravi: on 2026-10-01, your seat neighbour on the overnight bus from Majestic to Hosapete [[Ravi]] [[2026-10-01]].\n- Kiran: owner of Sunflower Cafe; met there on 2026-10-04 [[Kiran]].\n- Meera: at Sunflower Cafe on 2026-10-05, introduced by Kiran [[Meera]] [[Sunflower Cafe]].\n- Divya: Meera's cousin; met with Meera at Annapurna Mess on 2026-10-08 [[Divya]] [[Meera]].\n- Hanumappa (the boatman): took you on a coracle ride on the Tungabhadra on 2026-10-09 [[Hanumappa]]. The page doesn't say 'met', but that is where you encountered him.\n- Sameer: runs Blue Lagoon Shack on Kudle Beach and made you coffee when you arrived there on 2026-10-13 [[Sameer]]. The page doesn't say 'met' either.\n- Anna: at a cafe on Om Beach on 2026-10-14 [[Anna]] [[Om Beach]] [[2026-10-14]].",
+    "sources": [
+      "Ravi",
+      "2026-10-01",
+      "Kiran",
+      "Meera",
+      "Sunflower Cafe",
+      "Divya",
+      "Hanumappa",
+      "Sameer",
+      "Anna",
+      "Om Beach",
+      "2026-10-14"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 6,
+    "calls": [
+      "read_page(\"October 2026 Trip\")",
+      "search(\"met\")",
+      "read_page(\"Sameer\")",
+      "read_page(\"Hanumappa\")",
+      "read_page(\"Meera\")"
+    ],
+    "prompt_chars": 58338,
+    "trace": "traces/ask/2026-12-21_18-55-43_q01"
+  },
+  {
+    "question": "How do I know Meera?",
+    "answer": "You met Meera at [[Sunflower Cafe]] on 2026-10-05, introduced by [[Kiran]] [[Meera]]. She was travelling solo from Pune and sketching all the temples [[Meera]]. What she does is in conflict: she told you she's in her final year of architecture, but [[Divya]] (her cousin) said on 2026-10-08 that she's an architect who designs houses in Pune [[Meera]]. You later ran into her at [[Annapurna Mess]] on 2026-10-08 with Divya, and watched the sunrise at [[Matanga Hill]] with both of them on 2026-10-10 [[Meera]]. (You first wrote that you watched the Hemakuta Hill sunset with her on 2026-10-06, but corrected that on 2026-10-09: she had a headache and stayed back [[Meera]].)",
+    "sources": [
+      "Meera"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 2,
+    "calls": [
+      "read_page(\"Meera\")"
+    ],
+    "prompt_chars": 13820,
+    "trace": "traces/ask/2026-12-21_18-56-09_q02"
+  },
+  {
+    "question": "Where did I eat the best food in Hampi, and would I go back?",
+    "answer": "The best food you had in Hampi was the ragi mudde meal at Annapurna Mess, which you tried when you went back there for lunch on 2026-10-08 [[2026-10-08]]. You rated it above the pasta and said you'd come back to Hampi just for it [[Raghu]] [[Annapurna Mess]]. So yes: you wrote that you would go back, for that meal. Looking back on the trip, you also said you didn't like the touristy cafes on the bazaar side of Hampi [[Raghu]].",
+    "sources": [
+      "2026-10-08",
+      "Raghu",
+      "Annapurna Mess"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 3,
+    "calls": [
+      "read_page(\"Hampi\")",
+      "backlinks(\"Hampi\")"
+    ],
+    "prompt_chars": 25373,
+    "trace": "traces/ask/2026-12-21_18-56-17_q03"
+  },
+  {
+    "question": "Which places did I go to more than once?",
+    "answer": "Going by the Visits counts, these places got more than one visit: Kudle Beach (4) [[Kudle Beach]], Sunflower Cafe (4) [[Sunflower Cafe]], and two each for Annapurna Mess [[Annapurna Mess]], Blue Lagoon Shack [[Blue Lagoon Shack]], Half Moon Beach [[Half Moon Beach]], Hemakuta Hill [[Hemakuta Hill]], Hosapete [[Hosapete]], Om Beach [[Om Beach]] and Virupapur Gaddi [[Virupapur Gaddi]]. I opened only the Half Moon Beach page. Its two visits were on 2026-10-16, when it was packed and you left after 20 minutes, and on 2026-10-18, when you passed through on the trek from Kudle Beach to Paradise Beach with Anna [[Half Moon Beach]]. The other counts come from the index and I didn't open those pages.",
+    "sources": [
+      "Kudle Beach",
+      "Sunflower Cafe",
+      "Annapurna Mess",
+      "Blue Lagoon Shack",
+      "Half Moon Beach",
+      "Hemakuta Hill",
+      "Hosapete",
+      "Om Beach",
+      "Virupapur Gaddi"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [
+      "Kudle Beach",
+      "Sunflower Cafe",
+      "Annapurna Mess",
+      "Blue Lagoon Shack",
+      "Hemakuta Hill",
+      "Hosapete",
+      "Om Beach",
+      "Virupapur Gaddi"
+    ],
+    "steps": 2,
+    "calls": [
+      "read_page(\"Half Moon Beach\")"
+    ],
+    "prompt_chars": 13535,
+    "trace": "traces/ask/2026-12-21_18-56-28_q04"
+  },
+  {
+    "question": "What did I do on 9 October?",
+    "answer": "On 9 October you took a coracle ride on the Tungabhadra with Hanumappa, the boatman, for 300 for the hour; he spun the coracle around at the end on purpose and laughed the whole time [[2026-10-09]]. You also booked a train from Hosapete to Gokarna Road for 12 October at 6:40 am [[2026-10-09]]. And you corrected your 6 October entry: the sunset at Hemakuta Hill was with Divya, not Meera, who had a headache and stayed back at the guesthouse (the earlier note was written half asleep) [[2026-10-09]].",
+    "sources": [
+      "2026-10-09"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 2,
+    "calls": [
+      "read_page(\"2026-10-09\")"
+    ],
+    "prompt_chars": 13244,
+    "trace": "traces/ask/2026-12-21_18-56-42_q05"
+  },
+  {
+    "question": "What did I plan but not do, and why?",
+    "answer": "Never done:\n- Train from Hosapete to Gokarna Road on 2026-10-12: missed. The auto booked for 5:45 never came, you reached the station at 6:55 after the train had left, and the ticket was wasted. You took the 8 pm overnight sleeper bus instead [[Plans]].\n- Stopping at Badami Caves on the way to Gokarna: dropped, because there was no time after missing the train [[Plans]].\n\nNot done as planned, but done later or differently:\n- Sunrise at Matanga Hill on 2026-10-08: you slept through the alarm. You did it on 2026-10-10 with Meera and Divya [[Plans]].\n- Paradise Beach trek with Anna on 2026-10-16: cancelled because heavy rain all morning made the path over the rocks dangerous. You did it on 2026-10-18 [[Plans]].\n- Sunset at Hemakuta Hill with Meera on 2026-10-06: you went with Divya instead, because Meera had a headache and stayed back. This was first written as being with Meera and corrected on 2026-10-09 [[Plans]].\n- Half Moon Beach with Ravi on 2026-10-16: you went, but the journal does not say whether Ravi came along [[Plans]].\n\nStill open: where to go after Gokarna (maybe Udupi) was undecided as of 2026-10-20 [[Plans]].",
+    "sources": [
+      "Plans"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 2,
+    "calls": [
+      "read_page(\"Plans\")"
+    ],
+    "prompt_chars": 16851,
+    "trace": "traces/ask/2026-12-21_18-56-50_q06"
+  },
+  {
+    "question": "Did I catch the train I booked to Gokarna?",
+    "answer": "No. You booked the train from Hosapete to Gokarna Road on 2026-10-09, for 2026-10-12 at 6:40 am [[Plans]] [[2026-10-09]]. On 2026-10-12 you missed it: the auto booked for 5:45 never came, you reached the Hosapete station at 6:55 after the train had gone, and the ticket was wasted [[Plans]] [[Hosapete]]. You took the overnight sleeper bus from Hosapete at 8 pm instead, and dropped the planned Badami Caves stop for lack of time [[2026-10-12]] [[Badami Caves]].",
+    "sources": [
+      "Plans",
+      "2026-10-09",
+      "2026-10-12",
+      "Hosapete",
+      "Badami Caves"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 2,
+    "calls": [
+      "search(\"train\")"
+    ],
+    "prompt_chars": 15498,
+    "trace": "traces/ask/2026-12-21_18-57-01_q07"
+  },
+  {
+    "question": "What kind of places do I enjoy most?",
+    "answer": "Looking back on the October 2026 trip, you said you liked quiet places, local food, and being somewhere high at sunrise or sunset most [[Raghu]]. For example, you praised [[Virupapur Gaddi]] as \"way quieter than the bazaar side\", with \"nobody shouting at you to buy things\" [[Raghu]], and said sitting alone on [[Hemakuta Hill]] at sunset without your phone was \"exactly why I came\" [[Raghu]]. What you didn't like: crowds, anywhere with a speaker, and the touristy cafes on the bazaar side in Hampi [[Raghu]].",
+    "sources": [
+      "Raghu"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 2,
+    "calls": [
+      "read_page(\"Raghu\")"
+    ],
+    "prompt_chars": 14075,
+    "trace": "traces/ask/2026-12-21_18-57-10_q08"
+  },
+  {
+    "question": "Who recommended the cafe where I met Meera?",
+    "answer": "Ravi recommended it. You met Meera at Sunflower Cafe on 2026-10-05, where Kiran introduced you [[Meera]]. Ravi strongly recommended Sunflower Cafe on 2026-10-02, saying you \"HAVE to go\" [[Sunflower Cafe]].",
+    "sources": [
+      "Meera",
+      "Sunflower Cafe"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 3,
+    "calls": [
+      "read_page(\"Meera\")",
+      "read_page(\"Sunflower Cafe\")"
+    ],
+    "prompt_chars": 23753,
+    "trace": "traces/ask/2026-12-21_18-57-18_q09"
+  },
+  {
+    "question": "What did Ravi tell me about Gokarna, and was he right?",
+    "answer": "Ravi told you on 2026-10-02 that Gokarna's beaches include Kudle, Om, Half Moon and Paradise [[Gokarna]]. Here is how his claims held up:\n\n- **The beach walk:** He said you can walk Kudle -> Om -> Half Moon -> Paradise in one morning [[Gokarna]]. He was right. On 2026-10-18 it took about 3 hours with stops and was done before lunch [[Gokarna]].\n- **Om Beach:** He called it overrated and always crowded, and told you to skip it [[Om Beach]]. This is an open conflict. You found it neither overrated nor crowded on 2026-10-14, maybe because it was a weekday [[Om Beach]].\n- **Half Moon Beach:** He said it was almost empty and the best beach in Gokarna (2026-10-02), and later that it was dead quiet (2026-10-15) [[Half Moon Beach]]. Both are open conflicts. You found it packed on the afternoon of 2026-10-16, with a college group of about 30 and a speaker, and left after 20 minutes [[Half Moon Beach]].\n\nSo he was right about the walk. His crowd claims about Om and Half Moon disagree with what you saw, and those conflicts are still open. Whether Half Moon is the 'best' beach, the brain doesn't know.",
+    "sources": [
+      "Gokarna",
+      "Om Beach",
+      "Half Moon Beach"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 5,
+    "calls": [
+      "read_page(\"Gokarna\")",
+      "search(\"said by [[Ravi]] Gokarna\")",
+      "read_page(\"Half Moon Beach\")",
+      "read_page(\"Om Beach\")"
+    ],
+    "prompt_chars": 42835,
+    "trace": "traces/ask/2026-12-21_18-57-30_q10"
+  },
+  {
+    "question": "Who was with me at the sunset point on the 6th?",
+    "answer": "You watched the sunset at Hemakuta Hill on 2026-10-06 with Divya, who talked about Pune and college all evening; Meera had a headache and stayed back at the guesthouse [[2026-10-06]]. This was first written as being with Meera, and corrected on 2026-10-09 [[2026-10-06]].",
+    "sources": [
+      "2026-10-06"
+    ],
+    "unknown_sources": [],
+    "unopened_sources": [],
+    "steps": 2,
+    "calls": [
+      "read_page(\"2026-10-06\")"
+    ],
+    "prompt_chars": 13344,
+    "trace": "traces/ask/2026-12-21_18-57-54_q11"
+  }
+]
