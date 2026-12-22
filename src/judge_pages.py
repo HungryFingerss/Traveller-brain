@@ -19,7 +19,7 @@ from llm import MODEL, ask
 #   python src/judge_pages.py --compare         -> the owner's verdicts next to the judge's
 # One judge call per page. The judge sees the page and the whole journal: a fact must be in the day it cites, and
 # other days may pin down its details. (Round 1 showed it only the cited days: it then called true details from
-# other days "distorted", and the owner's check disagreed on 4 of 10. See notes/findings.md.)
+# other days "distorted", and the owner's check disagreed on 4 of 10: see results/pages_judged_round1.md.)
 # Each new --sample skips the lines of earlier rounds (results/check_pages_round*.md) and uses a new seed.
 
 ROOT = Path(__file__).resolve().parent.parent
