@@ -11,9 +11,8 @@ venv/
 .env
 
 predictions.md
+findings_full.md
 
-# the owner's own notes and findings (local only)
-notes/
 
 # what the model saw and said on each ingest (local only)
 traces/
